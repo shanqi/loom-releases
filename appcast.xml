@@ -3,6 +3,14 @@
     <channel>
         <title>Loom</title>
         <item>
+            <title>0.5.4</title>
+            <pubDate>Sat, 28 Nov 2026 19:44:40 -0800</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/shanqi/loom-releases/releases/download/v0.5.4/Loom-0.5.4.zip" length="5776693" type="application/octet-stream" sparkle:edSignature="tkpT4Zf5hUT3lmninZMZOfQALQNgfAzf+8ZX4AqKTw23gjeAduf+jk1TQdruHIWExT8czMNwavyHsVHRH8pGCQ=="/>
+        </item>
+        <item>
             <title>0.5.3</title>
             <pubDate>Thu, 19 Nov 2026 20:39:07 -0800</pubDate>
             <sparkle:version>1</sparkle:version>
