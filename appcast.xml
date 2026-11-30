@@ -3,6 +3,22 @@
     <channel>
         <title>Loom</title>
         <item>
+            <title>0.5.6</title>
+            <pubDate>Sun, 29 Nov 2026 16:37:01 -0800</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Loom 0.5.6</h2>
+<ul>
+<li>Choose <strong>Write a Section…</strong> in Draft to write one chapter at a time. Detailed mode aims for about 5,000 words for the selected chapter.</li>
+<li>Loom uses the outline, existing chapters, character notes and world rules for continuity. Rewriting a section saves the previous draft in Version History.</li>
+<li>Chapter titles use the full editor width and wrap naturally in narrow windows.</li>
+<li>The default AI timeout is now one hour. Adjust it in <strong>AI Settings → Advanced</strong>.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/shanqi/loom-releases/releases/download/v0.5.6/Loom-0.5.6.zip" length="5979856" type="application/octet-stream" sparkle:edSignature="0/rgUPM6WOtqQ1KBP0VJ2NcjiYs9yWuD6GkBK+1NT1PxCAXcPJiYrEjocXcMfM8XU7RHwe1K+X8lZvyRZx4aAA=="/>
+        </item>
+        <item>
             <title>0.5.5</title>
             <pubDate>Sun, 29 Nov 2026 13:22:41 -0800</pubDate>
             <sparkle:version>3</sparkle:version>
